@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810">
+<rect x="0" y="0" width="1440" height="810" rx="0" fill="#172B26" stroke="none" stroke-width="1"/>
+<text x="32" y="49" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start">DICE BINGO</text>
+<text x="720" y="47" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">CHAPTER 01  /  STAGE 01  /  CLASSIC</text>
+<text x="1400" y="48" fill="#D6A94D" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="end">0 G   |   SETTINGS</text>
+<rect x="30" y="75" width="285" height="550" rx="9" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="52" y="117" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">CURRENT SCORE</text>
+<text x="52" y="190" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="66" font-weight="700" text-anchor="start">184</text>
+<text x="52" y="226" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">TARGET 350</text>
+<rect x="52" y="245" width="240" height="12" rx="9" fill="#172B26" stroke="none" stroke-width="1"/>
+<rect x="52" y="245" width="126" height="12" rx="9" fill="#D6A94D" stroke="none" stroke-width="1"/>
+<path d="M52 289 L292 289" stroke="#4d6b5b" stroke-width="1" fill="none"/>
+<text x="52" y="327" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">TURNS LEFT</text>
+<text x="52" y="386" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="52" font-weight="700" text-anchor="start">5 / 8</text>
+<text x="52" y="439" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">BINGO MULTIPLIER</text>
+<text x="52" y="502" fill="#D6A94D" font-family="Arial, sans-serif" font-size="55" font-weight="700" text-anchor="start">×1</text>
+<text x="52" y="580" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">REROLLS LEFT: 2</text>
+<rect x="337" y="75" width="129" height="129" rx="10" fill="#426b53" stroke="#79B894" stroke-width="1.5"/>
+<text x="401.5" y="115" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">PAIR</text>
+<text x="401.5" y="144" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">LV. 1</text>
+<text x="401.5" y="183" fill="#79B894" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">✓</text>
+<rect x="476" y="75" width="129" height="129" rx="10" fill="#426b53" stroke="#79B894" stroke-width="1.5"/>
+<text x="540.5" y="115" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">FULL HOUSE</text>
+<text x="540.5" y="144" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">LV. 1</text>
+<text x="540.5" y="183" fill="#79B894" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">✓</text>
+<rect x="615" y="75" width="129" height="129" rx="10" fill="#426b53" stroke="#79B894" stroke-width="1.5"/>
+<text x="679.5" y="115" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">TWO PAIR</text>
+<text x="679.5" y="144" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">LV. 1</text>
+<text x="679.5" y="183" fill="#79B894" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">✓</text>
+<rect x="754" y="75" width="129" height="129" rx="10" fill="#514b31" stroke="#D6A94D" stroke-width="3"/>
+<text x="818.5" y="115" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">HIGH</text>
+<text x="818.5" y="144" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">LV. 1</text>
+<text x="818.5" y="183" fill="#D6A94D" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">+25</text>
+<rect x="337" y="214" width="129" height="129" rx="10" fill="#29433A" stroke="#4d6b5b" stroke-width="1.5"/>
+<text x="401.5" y="254" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">4 KIND</text>
+<text x="401.5" y="283" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">LV. 1</text>
+<text x="401.5" y="322" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">—</text>
+<rect x="476" y="214" width="129" height="129" rx="10" fill="#29433A" stroke="#4d6b5b" stroke-width="1.5"/>
+<text x="540.5" y="254" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">3 KIND</text>
+<text x="540.5" y="283" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">LV. 1</text>
+<text x="540.5" y="322" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">—</text>
+<rect x="615" y="214" width="129" height="129" rx="10" fill="#29433A" stroke="#4d6b5b" stroke-width="1.5"/>
+<text x="679.5" y="254" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">LOW</text>
+<text x="679.5" y="283" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">LV. 1</text>
+<text x="679.5" y="322" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">—</text>
+<rect x="754" y="214" width="129" height="129" rx="10" fill="#29433A" stroke="#4d6b5b" stroke-width="1.5"/>
+<text x="818.5" y="254" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">SMALL ST.</text>
+<text x="818.5" y="283" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">LV. 1</text>
+<text x="818.5" y="322" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">—</text>
+<rect x="337" y="353" width="129" height="129" rx="10" fill="#29433A" stroke="#D6A94D" stroke-width="1.5"/>
+<text x="401.5" y="393" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">TWO PAIR</text>
+<text x="401.5" y="422" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">LV. 1</text>
+<text x="401.5" y="461" fill="#D6A94D" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">+66</text>
+<rect x="476" y="353" width="129" height="129" rx="10" fill="#29433A" stroke="#D6A94D" stroke-width="1.5"/>
+<text x="540.5" y="393" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">HIGH</text>
+<text x="540.5" y="422" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">LV. 1</text>
+<text x="540.5" y="461" fill="#D6A94D" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">+25</text>
+<rect x="615" y="353" width="129" height="129" rx="10" fill="#29433A" stroke="#4d6b5b" stroke-width="1.5"/>
+<text x="679.5" y="393" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">4 KIND</text>
+<text x="679.5" y="422" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">LV. 1</text>
+<text x="679.5" y="461" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">—</text>
+<rect x="754" y="353" width="129" height="129" rx="10" fill="#29433A" stroke="#4d6b5b" stroke-width="1.5"/>
+<text x="818.5" y="393" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">3 KIND</text>
+<text x="818.5" y="422" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">LV. 1</text>
+<text x="818.5" y="461" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">—</text>
+<rect x="337" y="492" width="129" height="129" rx="10" fill="#29433A" stroke="#4d6b5b" stroke-width="1.5"/>
+<text x="401.5" y="532" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">LOW</text>
+<text x="401.5" y="561" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">LV. 1</text>
+<text x="401.5" y="600" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">—</text>
+<rect x="476" y="492" width="129" height="129" rx="10" fill="#29433A" stroke="#4d6b5b" stroke-width="1.5"/>
+<text x="540.5" y="532" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">SMALL ST.</text>
+<text x="540.5" y="561" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">LV. 1</text>
+<text x="540.5" y="600" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">—</text>
+<rect x="615" y="492" width="129" height="129" rx="10" fill="#29433A" stroke="#D6A94D" stroke-width="1.5"/>
+<text x="679.5" y="532" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">PAIR</text>
+<text x="679.5" y="561" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">LV. 1</text>
+<text x="679.5" y="600" fill="#D6A94D" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">+24</text>
+<rect x="754" y="492" width="129" height="129" rx="10" fill="#29433A" stroke="#4d6b5b" stroke-width="1.5"/>
+<text x="818.5" y="532" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">LARGE ST.</text>
+<text x="818.5" y="561" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle">LV. 1</text>
+<text x="818.5" y="600" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">—</text>
+<rect x="332" y="70" width="556" height="139" rx="12" stroke="#D6A94D" stroke-width="2" stroke-dasharray="8 6" fill="none"/>
+<rect x="909" y="75" width="501" height="550" rx="9" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="932" y="113" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start">RELICS  0 / 5</text>
+<rect x="932" y="131" width="79" height="70" rx="9" fill="#172B26" stroke="#4d6b5b" stroke-width="1"/>
+<text x="971.5" y="176" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="30" font-weight="400" text-anchor="middle">+</text>
+<rect x="1025" y="131" width="79" height="70" rx="9" fill="#172B26" stroke="#4d6b5b" stroke-width="1"/>
+<text x="1064.5" y="176" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="30" font-weight="400" text-anchor="middle">+</text>
+<rect x="1118" y="131" width="79" height="70" rx="9" fill="#172B26" stroke="#4d6b5b" stroke-width="1"/>
+<text x="1157.5" y="176" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="30" font-weight="400" text-anchor="middle">+</text>
+<rect x="1211" y="131" width="79" height="70" rx="9" fill="#172B26" stroke="#4d6b5b" stroke-width="1"/>
+<text x="1250.5" y="176" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="30" font-weight="400" text-anchor="middle">+</text>
+<rect x="1304" y="131" width="79" height="70" rx="9" fill="#172B26" stroke="#4d6b5b" stroke-width="1"/>
+<text x="1343.5" y="176" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="30" font-weight="400" text-anchor="middle">+</text>
+<text x="932" y="236" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start">CONSUMABLES  0 / 2</text>
+<rect x="1190" y="215" width="82" height="34" rx="9" fill="#172B26" stroke="#4d6b5b" stroke-width="1"/>
+<rect x="1285" y="215" width="82" height="34" rx="9" fill="#172B26" stroke="#4d6b5b" stroke-width="1"/>
+<path d="M932 269 L1387 269" stroke="#4d6b5b" stroke-width="1" fill="none"/>
+<text x="932" y="305" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">SELECTED  /  HIGH</text>
+<text x="932" y="353" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="36" font-weight="700" text-anchor="start">25 × 1 = 25</text>
+<text x="932" y="399" fill="#D6A94D" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start">NEW BINGO: +1 MULT</text>
+<text x="932" y="439" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">PROJECTED TOTAL</text>
+<text x="932" y="509" fill="#79B894" font-family="Arial, sans-serif" font-size="64" font-weight="700" text-anchor="start">418</text>
+<text x="1387" y="506" fill="#79B894" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="end">CLEAR</text>
+<text x="932" y="562" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start">(184 + 25) × 2</text>
+<rect x="30" y="640" width="1380" height="140" rx="9" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="50" y="672" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">YOUR DICE  /  CLICK TO HOLD</text>
+<rect x="60" y="693" width="65" height="65" rx="9.100000000000001" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="60" y="689" width="65" height="65" rx="9.100000000000001" fill="#EAE3CF" stroke="#D6A94D" stroke-width="3"/>
+<circle cx="76.25" cy="705.25" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="108.75" cy="705.25" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="92.5" cy="721.5" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="76.25" cy="737.75" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="108.75" cy="737.75" r="4.2250000000000005" fill="#172B26"/>
+<text x="92" y="772" fill="#D6A94D" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">HOLD</text>
+<rect x="154" y="693" width="65" height="65" rx="9.100000000000001" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="154" y="689" width="65" height="65" rx="9.100000000000001" fill="#EAE3CF" stroke="#D6A94D" stroke-width="3"/>
+<circle cx="170.25" cy="705.25" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="202.75" cy="705.25" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="186.5" cy="721.5" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="170.25" cy="737.75" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="202.75" cy="737.75" r="4.2250000000000005" fill="#172B26"/>
+<text x="186" y="772" fill="#D6A94D" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">HOLD</text>
+<rect x="248" y="693" width="65" height="65" rx="9.100000000000001" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="248" y="689" width="65" height="65" rx="9.100000000000001" fill="#EAE3CF" stroke="#D6A94D" stroke-width="3"/>
+<circle cx="264.25" cy="703.3" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="296.75" cy="703.3" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="264.25" cy="721.5" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="296.75" cy="721.5" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="264.25" cy="739.7" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="296.75" cy="739.7" r="4.2250000000000005" fill="#172B26"/>
+<text x="280" y="772" fill="#D6A94D" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">HOLD</text>
+<rect x="342" y="693" width="65" height="65" rx="9.100000000000001" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="342" y="689" width="65" height="65" rx="9.100000000000001" fill="#EAE3CF" stroke="#D6A94D" stroke-width="3"/>
+<circle cx="358.25" cy="703.3" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="390.75" cy="703.3" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="358.25" cy="721.5" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="390.75" cy="721.5" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="358.25" cy="739.7" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="390.75" cy="739.7" r="4.2250000000000005" fill="#172B26"/>
+<text x="374" y="772" fill="#D6A94D" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">HOLD</text>
+<rect x="436" y="693" width="65" height="65" rx="9.100000000000001" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="436" y="689" width="65" height="65" rx="9.100000000000001" fill="#EAE3CF" stroke="#9d9a87" stroke-width="1"/>
+<circle cx="452.25" cy="705.25" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="468.5" cy="721.5" r="4.2250000000000005" fill="#172B26"/>
+<circle cx="484.75" cy="737.75" r="4.2250000000000005" fill="#172B26"/>
+<text x="468" y="772" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">FREE</text>
+<rect x="565" y="674" width="320" height="70" rx="9" fill="#3b5848" stroke="#4d6b5b" stroke-width="1"/>
+<text x="725" y="718" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">REROLL (2)</text>
+<rect x="905" y="674" width="480" height="70" rx="9" fill="#D6A94D" stroke="none" stroke-width="1"/>
+<text x="1145" y="718" fill="#172B26" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle">CONFIRM HAND</text>
+<text x="1145" y="769" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">CHANCE</text>
+</svg>

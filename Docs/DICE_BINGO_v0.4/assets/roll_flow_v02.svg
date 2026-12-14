@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="950" viewBox="0 0 1440 950">
+<rect x="0" y="0" width="1440" height="950" rx="0" fill="#172B26" stroke="none" stroke-width="1"/>
+<text x="32" y="49" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start">DICE BINGO  /  ROLL SEQUENCE</text>
+<text x="1405" y="49" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="end">STORYBOARD · v0.2</text>
+<rect x="30" y="76" width="450" height="410" rx="12" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="48" y="113" fill="#D6A94D" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">01  ROLL BUTTON</text>
+<text x="48" y="463" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Open overlay from the bingo board.</text>
+<rect x="48" y="131" width="414" height="302" rx="9" fill="#172B26" stroke="#4d6b5b" stroke-width="1"/>
+<rect x="153" y="149" width="44" height="44" rx="4" fill="#426b53" stroke="#79B894" stroke-width="1"/>
+<text x="175" y="176" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">✓</text>
+<rect x="202" y="149" width="44" height="44" rx="4" fill="#426b53" stroke="#79B894" stroke-width="1"/>
+<text x="224" y="176" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">✓</text>
+<rect x="251" y="149" width="44" height="44" rx="4" fill="#426b53" stroke="#79B894" stroke-width="1"/>
+<text x="273" y="176" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">✓</text>
+<rect x="300" y="149" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="322" y="176" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="153" y="198" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="175" y="225" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="202" y="198" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="224" y="225" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="251" y="198" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="273" y="225" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="300" y="198" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="322" y="225" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="153" y="247" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="175" y="274" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="202" y="247" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="224" y="274" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="251" y="247" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="273" y="274" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="300" y="247" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="322" y="274" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="153" y="296" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="175" y="323" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="202" y="296" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="224" y="323" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="251" y="296" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="273" y="323" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="300" y="296" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="322" y="323" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="153" y="364" width="202" height="43" rx="5" fill="#D6A94D" stroke="none" stroke-width="1"/>
+<text x="254" y="391" fill="#172B26" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">ROLL DICE</text>
+<rect x="495" y="76" width="450" height="410" rx="12" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="513" y="113" fill="#D6A94D" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">02  CUP APPEARS</text>
+<text x="513" y="463" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Large cup and felt tray.</text>
+<rect x="513" y="131" width="414" height="302" rx="9" fill="#172B26" stroke="#4d6b5b" stroke-width="1"/>
+<rect x="525" y="143" width="390" height="252" rx="15" fill="#97764f" stroke="#c5a57a" stroke-width="2"/>
+<rect x="537" y="155" width="366" height="228" rx="10" fill="#355b45" stroke="#203d2d" stroke-width="3"/>
+<g transform="translate(656 194) rotate(0 64.0 64.0)"><ellipse cx="64.0" cy="122.88" rx="56.32" ry="11.52" fill="#10251b" opacity=".5"/><path d="M0 17.92 L15.36 108.8 Q64.0 133.12 112.64 108.8 L128 17.92 Z" fill="#94734d" stroke="#c1a17a" stroke-width="2"/><ellipse cx="64.0" cy="17.92" rx="64.0" ry="17.92" fill="#b99a71"/><ellipse cx="64.0" cy="17.92" rx="52.48" ry="11.52" fill="#403126"/></g>
+<rect x="671" y="200" width="25" height="25" rx="3.5000000000000004" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="671" y="196" width="25" height="25" rx="3.5000000000000004" fill="#EAE3CF" stroke="#9d9a87" stroke-width="1"/>
+<circle cx="677.25" cy="202.25" r="1.625" fill="#172B26"/>
+<circle cx="683.5" cy="208.5" r="1.625" fill="#172B26"/>
+<circle cx="689.75" cy="214.75" r="1.625" fill="#172B26"/>
+<rect x="700" y="209" width="25" height="25" rx="3.5000000000000004" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="700" y="205" width="25" height="25" rx="3.5000000000000004" fill="#EAE3CF" stroke="#9d9a87" stroke-width="1"/>
+<circle cx="706.25" cy="211.25" r="1.625" fill="#172B26"/>
+<circle cx="718.75" cy="211.25" r="1.625" fill="#172B26"/>
+<circle cx="712.5" cy="217.5" r="1.625" fill="#172B26"/>
+<circle cx="706.25" cy="223.75" r="1.625" fill="#172B26"/>
+<circle cx="718.75" cy="223.75" r="1.625" fill="#172B26"/>
+<rect x="729" y="200" width="25" height="25" rx="3.5000000000000004" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="729" y="196" width="25" height="25" rx="3.5000000000000004" fill="#EAE3CF" stroke="#9d9a87" stroke-width="1"/>
+<circle cx="735.25" cy="201.5" r="1.625" fill="#172B26"/>
+<circle cx="747.75" cy="201.5" r="1.625" fill="#172B26"/>
+<circle cx="735.25" cy="208.5" r="1.625" fill="#172B26"/>
+<circle cx="747.75" cy="208.5" r="1.625" fill="#172B26"/>
+<circle cx="735.25" cy="215.5" r="1.625" fill="#172B26"/>
+<circle cx="747.75" cy="215.5" r="1.625" fill="#172B26"/>
+<text x="720" y="367" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">SHAKE TO ROLL</text>
+<text x="720" y="420" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">QUICK ROLL AVAILABLE</text>
+<rect x="960" y="76" width="450" height="410" rx="12" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="978" y="113" fill="#D6A94D" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">03  SHAKE</text>
+<text x="978" y="463" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Shake device or drag mouse.</text>
+<rect x="978" y="131" width="414" height="302" rx="9" fill="#172B26" stroke="#4d6b5b" stroke-width="1"/>
+<rect x="990" y="143" width="390" height="252" rx="15" fill="#97764f" stroke="#c5a57a" stroke-width="2"/>
+<rect x="1002" y="155" width="366" height="228" rx="10" fill="#355b45" stroke="#203d2d" stroke-width="3"/>
+<g transform="translate(1121 194) rotate(-18 64.0 64.0)"><ellipse cx="64.0" cy="122.88" rx="56.32" ry="11.52" fill="#10251b" opacity=".5"/><path d="M0 17.92 L15.36 108.8 Q64.0 133.12 112.64 108.8 L128 17.92 Z" fill="#94734d" stroke="#c1a17a" stroke-width="2"/><ellipse cx="64.0" cy="17.92" rx="64.0" ry="17.92" fill="#b99a71"/><ellipse cx="64.0" cy="17.92" rx="52.48" ry="11.52" fill="#403126"/></g>
+<path d="M1093 211 q-30 44 0 90 M1274 211 q30 44 0 90" stroke="#EAE3CF" stroke-width="3" fill="none"/>
+<text x="1185" y="367" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">SHAKE TO ROLL</text>
+<text x="1185" y="420" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">QUICK ROLL AVAILABLE</text>
+<rect x="30" y="501" width="450" height="410" rx="12" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="48" y="538" fill="#D6A94D" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">04  THROW</text>
+<text x="48" y="888" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Auto throw when shake is sufficient.</text>
+<rect x="48" y="556" width="414" height="302" rx="9" fill="#172B26" stroke="#4d6b5b" stroke-width="1"/>
+<rect x="60" y="568" width="390" height="252" rx="15" fill="#97764f" stroke="#c5a57a" stroke-width="2"/>
+<rect x="72" y="580" width="366" height="228" rx="10" fill="#355b45" stroke="#203d2d" stroke-width="3"/>
+<g transform="translate(106 609) rotate(-105 50.0 50.0)"><ellipse cx="50.0" cy="96.0" rx="44.0" ry="9.0" fill="#10251b" opacity=".5"/><path d="M0 14.000000000000002 L12.0 85.0 Q50.0 104.0 88.0 85.0 L100 14.000000000000002 Z" fill="#94734d" stroke="#c1a17a" stroke-width="2"/><ellipse cx="50.0" cy="14.000000000000002" rx="50.0" ry="14.000000000000002" fill="#b99a71"/><ellipse cx="50.0" cy="14.000000000000002" rx="41.0" ry="9.0" fill="#403126"/></g>
+<rect x="218" y="614" width="43" height="43" rx="6.0200000000000005" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="218" y="610" width="43" height="43" rx="6.0200000000000005" fill="#EAE3CF" stroke="#9d9a87" stroke-width="1"/>
+<circle cx="228.75" cy="620.75" r="2.795" fill="#172B26"/>
+<circle cx="250.25" cy="620.75" r="2.795" fill="#172B26"/>
+<circle cx="239.5" cy="631.5" r="2.795" fill="#172B26"/>
+<circle cx="228.75" cy="642.25" r="2.795" fill="#172B26"/>
+<circle cx="250.25" cy="642.25" r="2.795" fill="#172B26"/>
+<rect x="288" y="663" width="43" height="43" rx="6.0200000000000005" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="288" y="659" width="43" height="43" rx="6.0200000000000005" fill="#EAE3CF" stroke="#9d9a87" stroke-width="1"/>
+<circle cx="298.75" cy="669.75" r="2.795" fill="#172B26"/>
+<circle cx="320.25" cy="669.75" r="2.795" fill="#172B26"/>
+<circle cx="309.5" cy="680.5" r="2.795" fill="#172B26"/>
+<circle cx="298.75" cy="691.25" r="2.795" fill="#172B26"/>
+<circle cx="320.25" cy="691.25" r="2.795" fill="#172B26"/>
+<rect x="348" y="613" width="43" height="43" rx="6.0200000000000005" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="348" y="609" width="43" height="43" rx="6.0200000000000005" fill="#EAE3CF" stroke="#9d9a87" stroke-width="1"/>
+<circle cx="358.75" cy="618.46" r="2.795" fill="#172B26"/>
+<circle cx="380.25" cy="618.46" r="2.795" fill="#172B26"/>
+<circle cx="358.75" cy="630.5" r="2.795" fill="#172B26"/>
+<circle cx="380.25" cy="630.5" r="2.795" fill="#172B26"/>
+<circle cx="358.75" cy="642.54" r="2.795" fill="#172B26"/>
+<circle cx="380.25" cy="642.54" r="2.795" fill="#172B26"/>
+<rect x="228" y="730" width="43" height="43" rx="6.0200000000000005" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="228" y="726" width="43" height="43" rx="6.0200000000000005" fill="#EAE3CF" stroke="#9d9a87" stroke-width="1"/>
+<circle cx="238.75" cy="735.46" r="2.795" fill="#172B26"/>
+<circle cx="260.25" cy="735.46" r="2.795" fill="#172B26"/>
+<circle cx="238.75" cy="747.5" r="2.795" fill="#172B26"/>
+<circle cx="260.25" cy="747.5" r="2.795" fill="#172B26"/>
+<circle cx="238.75" cy="759.54" r="2.795" fill="#172B26"/>
+<circle cx="260.25" cy="759.54" r="2.795" fill="#172B26"/>
+<rect x="318" y="733" width="43" height="43" rx="6.0200000000000005" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="318" y="729" width="43" height="43" rx="6.0200000000000005" fill="#EAE3CF" stroke="#9d9a87" stroke-width="1"/>
+<circle cx="328.75" cy="739.75" r="2.795" fill="#172B26"/>
+<circle cx="339.5" cy="750.5" r="2.795" fill="#172B26"/>
+<circle cx="350.25" cy="761.25" r="2.795" fill="#172B26"/>
+<rect x="495" y="501" width="450" height="410" rx="12" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="513" y="538" fill="#D6A94D" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">05  REVEAL</text>
+<text x="513" y="888" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Show settled dice briefly.</text>
+<rect x="513" y="556" width="414" height="302" rx="9" fill="#172B26" stroke="#4d6b5b" stroke-width="1"/>
+<rect x="525" y="568" width="390" height="252" rx="15" fill="#97764f" stroke="#c5a57a" stroke-width="2"/>
+<rect x="537" y="580" width="366" height="228" rx="10" fill="#355b45" stroke="#203d2d" stroke-width="3"/>
+<rect x="573" y="615" width="62" height="62" rx="8.680000000000001" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="573" y="611" width="62" height="62" rx="8.680000000000001" fill="#EAE3CF" stroke="#9d9a87" stroke-width="1"/>
+<circle cx="588.5" cy="626.5" r="4.03" fill="#172B26"/>
+<circle cx="619.5" cy="626.5" r="4.03" fill="#172B26"/>
+<circle cx="604.0" cy="642.0" r="4.03" fill="#172B26"/>
+<circle cx="588.5" cy="657.5" r="4.03" fill="#172B26"/>
+<circle cx="619.5" cy="657.5" r="4.03" fill="#172B26"/>
+<rect x="686" y="615" width="62" height="62" rx="8.680000000000001" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="686" y="611" width="62" height="62" rx="8.680000000000001" fill="#EAE3CF" stroke="#9d9a87" stroke-width="1"/>
+<circle cx="701.5" cy="626.5" r="4.03" fill="#172B26"/>
+<circle cx="732.5" cy="626.5" r="4.03" fill="#172B26"/>
+<circle cx="717.0" cy="642.0" r="4.03" fill="#172B26"/>
+<circle cx="701.5" cy="657.5" r="4.03" fill="#172B26"/>
+<circle cx="732.5" cy="657.5" r="4.03" fill="#172B26"/>
+<rect x="797" y="615" width="62" height="62" rx="8.680000000000001" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="797" y="611" width="62" height="62" rx="8.680000000000001" fill="#EAE3CF" stroke="#9d9a87" stroke-width="1"/>
+<circle cx="812.5" cy="624.64" r="4.03" fill="#172B26"/>
+<circle cx="843.5" cy="624.64" r="4.03" fill="#172B26"/>
+<circle cx="812.5" cy="642.0" r="4.03" fill="#172B26"/>
+<circle cx="843.5" cy="642.0" r="4.03" fill="#172B26"/>
+<circle cx="812.5" cy="659.36" r="4.03" fill="#172B26"/>
+<circle cx="843.5" cy="659.36" r="4.03" fill="#172B26"/>
+<rect x="628" y="710" width="62" height="62" rx="8.680000000000001" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="628" y="706" width="62" height="62" rx="8.680000000000001" fill="#EAE3CF" stroke="#9d9a87" stroke-width="1"/>
+<circle cx="643.5" cy="719.64" r="4.03" fill="#172B26"/>
+<circle cx="674.5" cy="719.64" r="4.03" fill="#172B26"/>
+<circle cx="643.5" cy="737.0" r="4.03" fill="#172B26"/>
+<circle cx="674.5" cy="737.0" r="4.03" fill="#172B26"/>
+<circle cx="643.5" cy="754.36" r="4.03" fill="#172B26"/>
+<circle cx="674.5" cy="754.36" r="4.03" fill="#172B26"/>
+<rect x="747" y="710" width="62" height="62" rx="8.680000000000001" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="747" y="706" width="62" height="62" rx="8.680000000000001" fill="#EAE3CF" stroke="#9d9a87" stroke-width="1"/>
+<circle cx="762.5" cy="721.5" r="4.03" fill="#172B26"/>
+<circle cx="778.0" cy="737.0" r="4.03" fill="#172B26"/>
+<circle cx="793.5" cy="752.5" r="4.03" fill="#172B26"/>
+<rect x="960" y="501" width="450" height="410" rx="12" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="978" y="538" fill="#D6A94D" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">06  RETURN</text>
+<text x="978" y="888" fill="#9fb2a4" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Auto close. Hold dice on the board.</text>
+<rect x="978" y="556" width="414" height="302" rx="9" fill="#172B26" stroke="#4d6b5b" stroke-width="1"/>
+<rect x="1083" y="574" width="44" height="44" rx="4" fill="#426b53" stroke="#79B894" stroke-width="1"/>
+<text x="1105" y="601" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">✓</text>
+<rect x="1132" y="574" width="44" height="44" rx="4" fill="#426b53" stroke="#79B894" stroke-width="1"/>
+<text x="1154" y="601" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">✓</text>
+<rect x="1181" y="574" width="44" height="44" rx="4" fill="#426b53" stroke="#79B894" stroke-width="1"/>
+<text x="1203" y="601" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">✓</text>
+<rect x="1230" y="574" width="44" height="44" rx="4" fill="#514b31" stroke="#D6A94D" stroke-width="1"/>
+<text x="1252" y="601" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">+</text>
+<rect x="1083" y="623" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="1105" y="650" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="1132" y="623" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="1154" y="650" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="1181" y="623" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="1203" y="650" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="1230" y="623" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="1252" y="650" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="1083" y="672" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="1105" y="699" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="1132" y="672" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="1154" y="699" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="1181" y="672" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="1203" y="699" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="1230" y="672" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="1252" y="699" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="1083" y="721" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="1105" y="748" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="1132" y="721" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="1154" y="748" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="1181" y="721" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="1203" y="748" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="1230" y="721" width="44" height="44" rx="4" fill="#29433A" stroke="#4d6b5b" stroke-width="1"/>
+<text x="1252" y="748" fill="#EAE3CF" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">·</text>
+<rect x="990" y="787" width="32" height="32" rx="4.48" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="990" y="783" width="32" height="32" rx="4.48" fill="#EAE3CF" stroke="#D6A94D" stroke-width="3"/>
+<circle cx="998.0" cy="791.0" r="2.08" fill="#172B26"/>
+<circle cx="1014.0" cy="791.0" r="2.08" fill="#172B26"/>
+<circle cx="1006.0" cy="799.0" r="2.08" fill="#172B26"/>
+<circle cx="998.0" cy="807.0" r="2.08" fill="#172B26"/>
+<circle cx="1014.0" cy="807.0" r="2.08" fill="#172B26"/>
+<rect x="1030" y="787" width="32" height="32" rx="4.48" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="1030" y="783" width="32" height="32" rx="4.48" fill="#EAE3CF" stroke="#D6A94D" stroke-width="3"/>
+<circle cx="1038.0" cy="791.0" r="2.08" fill="#172B26"/>
+<circle cx="1054.0" cy="791.0" r="2.08" fill="#172B26"/>
+<circle cx="1046.0" cy="799.0" r="2.08" fill="#172B26"/>
+<circle cx="1038.0" cy="807.0" r="2.08" fill="#172B26"/>
+<circle cx="1054.0" cy="807.0" r="2.08" fill="#172B26"/>
+<rect x="1070" y="787" width="32" height="32" rx="4.48" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="1070" y="783" width="32" height="32" rx="4.48" fill="#EAE3CF" stroke="#D6A94D" stroke-width="3"/>
+<circle cx="1078.0" cy="790.04" r="2.08" fill="#172B26"/>
+<circle cx="1094.0" cy="790.04" r="2.08" fill="#172B26"/>
+<circle cx="1078.0" cy="799.0" r="2.08" fill="#172B26"/>
+<circle cx="1094.0" cy="799.0" r="2.08" fill="#172B26"/>
+<circle cx="1078.0" cy="807.96" r="2.08" fill="#172B26"/>
+<circle cx="1094.0" cy="807.96" r="2.08" fill="#172B26"/>
+<rect x="1110" y="787" width="32" height="32" rx="4.48" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="1110" y="783" width="32" height="32" rx="4.48" fill="#EAE3CF" stroke="#D6A94D" stroke-width="3"/>
+<circle cx="1118.0" cy="790.04" r="2.08" fill="#172B26"/>
+<circle cx="1134.0" cy="790.04" r="2.08" fill="#172B26"/>
+<circle cx="1118.0" cy="799.0" r="2.08" fill="#172B26"/>
+<circle cx="1134.0" cy="799.0" r="2.08" fill="#172B26"/>
+<circle cx="1118.0" cy="807.96" r="2.08" fill="#172B26"/>
+<circle cx="1134.0" cy="807.96" r="2.08" fill="#172B26"/>
+<rect x="1150" y="787" width="32" height="32" rx="4.48" fill="#b8b09b" stroke="none" stroke-width="1"/>
+<rect x="1150" y="783" width="32" height="32" rx="4.48" fill="#EAE3CF" stroke="#9d9a87" stroke-width="1"/>
+<circle cx="1158.0" cy="791.0" r="2.08" fill="#172B26"/>
+<circle cx="1166.0" cy="799.0" r="2.08" fill="#172B26"/>
+<circle cx="1174.0" cy="807.0" r="2.08" fill="#172B26"/>
+<rect x="1203" y="783" width="176" height="35" rx="5" fill="#D6A94D" stroke="none" stroke-width="1"/>
+<text x="1291" y="805" fill="#172B26" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">REROLL</text>
+</svg>
